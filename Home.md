@@ -22,5 +22,5 @@
 <hr></hr>
 
 #### 本站永久域名 
-★ https://git.io/1fan 
+★ https://git.io/1fan </p>
 ★ j.mp/fanq 
