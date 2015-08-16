@@ -6,8 +6,7 @@
 <a href="https://git.io/fgp" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/8962833/542b236c-35f7-11e5-9b6b-5ecef4e6a46e.jpg" width="200"  height="60"></a></p>
 <a href="https://pipes.yahoo.com/pipes/pipe.run?_id=40fbfb511221f769a51746fa91a1ff4f" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/8989046/46aa60b8-36c4-11e5-8080-9a1ed49baf63.jpg" width="200"  height="60"></a></p>
 
-###天津爆炸聚焦（需翻墙）
-<a href="http://www.epochtimes.com/gb/15/8/15/n4504977.htm">【独家】天津爆炸习震怒跳起 对江父子采取行动</a>
+###<a href="http://www.epochtimes.com/gb/15/8/15/n4504977.htm">【独家】天津爆炸习震怒跳起 对江父子采取行动（需翻墙）</a>
 
 接近中南海的知情人士告诉大纪元，8月12日天津大爆炸后，习近平两晚没睡着，已经暂时控制江泽民父子。这次大爆炸是江逼习近平下手。此前大纪元报导，江泽民、曾庆红曾策划暗杀习近平，所以习一定会抓捕江、曾。 
 
