@@ -5,12 +5,9 @@
 <a href="http://git.io/2S1IBQ" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/8963614/a7cea12a-35fb-11e5-8285-2c052e5ea386.jpg" width="200"  height="60"  hspace= 15></a>
 <a href="https://git.io/fgp" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/8962833/542b236c-35f7-11e5-9b6b-5ecef4e6a46e.jpg" width="200"  height="60"></a></p>
 <a href="https://pipes.yahoo.com/pipes/pipe.run?_id=40fbfb511221f769a51746fa91a1ff4f" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/8989046/46aa60b8-36c4-11e5-8080-9a1ed49baf63.jpg" width="200"  height="60"></a></p>
-<hr>天津大爆炸最新禁闻快览</hr>
-###<a href="http://www.epochtimes.com/gb/15/8/15/n4504977.htm">【独家】天津爆炸习震怒跳起 对江父子采取行动（需翻墙）</a>
+####天津大爆炸最新禁闻快览</hr>
+#####<a href="https://github.com/znianw/1click/wiki/%E3%80%90%E7%8B%AC%E5%AE%B6%E3%80%91%E5%A4%A9%E6%B4%A5%E7%88%86%E7%82%B8%E4%B9%A0%E4%B8%A4%E6%99%9A%E6%B2%A1%E7%9D%A1-%E5%AF%B9%E6%B1%9F%E7%88%B6%E5%AD%90%E9%87%87%E5%8F%96%E8%A1%8C%E5%8A%A8">【独家】天津爆炸习震怒跳起 对江父子采取行动（需翻墙）</a>
 接近中南海的知情人士告诉大纪元，8月12日天津大爆炸后，习近平两晚没睡着，已经暂时控制江泽民父子。这次大爆炸是江逼习近平下手。此前大纪元报导，江泽民、曾庆红曾策划暗杀习近平，所以习一定会抓捕江、曾。 
-
-全文地址：http://www.epochtimes.com/gb/15/8/15/n4504977.htm
-
 
 ###软件介绍
 - 无界浏览是建立在GIFT技术平台上的免费翻墙软件，全程超级安全加密，让您访问的网站和浏览的内容无人知晓，并且不会在本机和互联网上留下任何上网痕迹。保护用户的安全及隐私，是我们的第一宗旨和要务。助您隐秘跨越网络封锁，自由登陆世界上任何一家网站。无界浏览的特别镜像技术，让您快速地访问原本速度不高的网站，让翻墙浏览轻松自在。
