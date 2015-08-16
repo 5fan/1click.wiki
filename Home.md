@@ -1,3 +1,11 @@
+###一键翻墙 ★ 简单快速的翻墙方法 ★ 即时更新
+✓完全免费 &nbsp;&nbsp;&nbsp; ✓免安装  &nbsp;&nbsp;&nbsp;  ✓无插件无广告
+
+<a href="http://git.io/HNvvvQ"><img src="https://cloud.githubusercontent.com/assets/13546896/8962834/542bc3b2-35f7-11e5-8cd8-d275cecec187.jpg" width="200"  height="60"></a>
+<a href="http://git.io/2S1IBQ" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/8963614/a7cea12a-35fb-11e5-8285-2c052e5ea386.jpg" width="200"  height="60"  hspace= 15></a>
+<a href="https://git.io/fgp" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/8962833/542b236c-35f7-11e5-9b6b-5ecef4e6a46e.jpg" width="200"  height="60"></a></p>
+<a href="https://pipes.yahoo.com/pipes/pipe.run?_id=40fbfb511221f769a51746fa91a1ff4f" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/8989046/46aa60b8-36c4-11e5-8080-9a1ed49baf63.jpg" width="200"  height="60"></a></p>
+<hr></hr>
 ###★天津大爆炸事件聚焦 ★ 免翻墙快览 ★</hr>
 #####<a href="https://github.com/znianw/1click/wiki/%E3%80%90%E7%8B%AC%E5%AE%B6%E3%80%91%E5%A4%A9%E6%B4%A5%E7%88%86%E7%82%B8%E4%B9%A0%E4%B8%A4%E6%99%9A%E6%B2%A1%E7%9D%A1-%E5%AF%B9%E6%B1%9F%E7%88%B6%E5%AD%90%E9%87%87%E5%8F%96%E8%A1%8C%E5%8A%A8">✓【独家】天津爆炸习震怒跳起 对江父子采取行动</a>
 接近中南海的知情人士告诉大纪元，8月12日天津大爆炸后，习近平两晚没睡着，已经暂时控制江泽民父子。这次大爆炸是江逼习近平下手。此前大纪元报导，江泽民、曾庆红曾策划暗杀习近平，所以习一定会抓捕江、曾。
@@ -8,14 +16,6 @@
 中共军报日前发布快讯称，军方将于8月17日起在渤海进行实弹军演。正值天津港“8.12”爆炸事故发生后不久，军方突然宣布军演，此消息立即引起大陆网络舆论关注。有评论认为，军演或与当下中共高层博弈有关，还有评论对于军方选择江泽民生日这一天演习，指当局暗示意味明显。
 #####<a href="https://github.com/znianw/1click/wiki/%E5%8C%97%E6%88%B4%E6%B2%B3%E4%BC%9A%E7%BB%93%E6%9D%9F%E8%83%A1%E9%94%A6%E6%B6%9B%E9%9C%B2%E9%9D%A2-%E6%B1%9F%E6%B3%BD%E6%B0%91%E7%96%91%E8%A2%AB%E6%8E%A7%E5%88%B6">✓北戴河会结束胡锦涛露面 江泽民疑被控制</a>
 8月16日，隐身多日的习近平等7常委与胡锦涛露面参加尉健行的葬礼。中共前党魁江泽民再度缺席。网络流传天津爆炸是江泽民集团针对习近平的恐怖活动。有消息称，天津爆炸后 江泽民父子已被限制行动。
-<hr></hr>
-###一键翻墙 ★ 简单快速的翻墙方法 ★ 即时更新
-✓完全免费 &nbsp;&nbsp;&nbsp; ✓免安装  &nbsp;&nbsp;&nbsp;  ✓无插件无广告
-
-<a href="http://git.io/HNvvvQ"><img src="https://cloud.githubusercontent.com/assets/13546896/8962834/542bc3b2-35f7-11e5-8cd8-d275cecec187.jpg" width="200"  height="60"></a>
-<a href="http://git.io/2S1IBQ" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/8963614/a7cea12a-35fb-11e5-8285-2c052e5ea386.jpg" width="200"  height="60"  hspace= 15></a>
-<a href="https://git.io/fgp" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/8962833/542b236c-35f7-11e5-9b6b-5ecef4e6a46e.jpg" width="200"  height="60"></a></p>
-<a href="https://pipes.yahoo.com/pipes/pipe.run?_id=40fbfb511221f769a51746fa91a1ff4f" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/8989046/46aa60b8-36c4-11e5-8080-9a1ed49baf63.jpg" width="200"  height="60"></a></p>
 
 ###软件介绍
 - 无界浏览是建立在GIFT技术平台上的免费翻墙软件，全程超级安全加密，让您访问的网站和浏览的内容无人知晓，并且不会在本机和互联网上留下任何上网痕迹。保护用户的安全及隐私，是我们的第一宗旨和要务。助您隐秘跨越网络封锁，自由登陆世界上任何一家网站。无界浏览的特别镜像技术，让您快速地访问原本速度不高的网站，让翻墙浏览轻松自在。
