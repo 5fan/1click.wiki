@@ -7,7 +7,11 @@
 <a href="https://pipes.yahoo.com/pipes/pipe.run?_id=40fbfb511221f769a51746fa91a1ff4f" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/8989046/46aa60b8-36c4-11e5-8080-9a1ed49baf63.jpg" width="200"  height="60"></a></p>
 <hr></hr>
 ###★天津大爆炸事件聚焦 ★ 免翻墙快览 ★</hr>
+
 #####<a href="https://github.com/znianw/1click/wiki/%E3%80%90%E6%96%B0%E3%80%91%E5%A4%A9%E6%B4%A5%E8%98%91%E8%8F%87%E4%BA%91%E4%B8%8B%E7%9A%84%E6%83%8A%E5%A4%A9%E9%BB%91%E5%B9%95">✓【新】天津蘑菇云下的惊天黑幕
+</a>
+
+#####<a href="https://github.com/znianw/1click/wiki/%E5%A4%A9%E6%B4%A5%E7%88%86%E7%82%B8%E6%B6%89%E5%91%A8%E6%B0%B8%E5%BA%B7%E7%BA%A7%E4%BA%BA%E7%89%A9%EF%BC%9F%E4%B9%A0%E6%9D%8E%E7%8E%8B%E8%81%94%E6%89%8B%E5%BC%BA%E7%A1%AC%E5%8F%91%E5%A3%B0>✓【新】天津爆炸涉周永康级人物？习李王联手强硬发声
 </a>
 
 #####<a href="https://github.com/znianw/1click/wiki/%E3%80%90%E6%96%B0%E3%80%91%E5%A4%A9%E6%B4%A58%C2%B712%E7%88%86%E7%82%B8%E6%B6%89%E4%BA%8B%E4%BC%81%E4%B8%9A%E7%89%B5%E5%87%BA%E5%8E%9F%E5%85%AC%E5%AE%89%E5%B1%80%E9%95%BF">✓【新】天津8·12爆炸涉事企业牵出原公安局长
