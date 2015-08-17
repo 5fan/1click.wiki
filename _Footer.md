@@ -1,1 +1,1 @@
-★ 本站永久网址 http://j.mp/fanq ★ 
+★ 本站永久网址 https://git.io/1fan ★ 
