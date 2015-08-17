@@ -7,6 +7,12 @@
 <a href="https://pipes.yahoo.com/pipes/pipe.run?_id=40fbfb511221f769a51746fa91a1ff4f" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/8989046/46aa60b8-36c4-11e5-8080-9a1ed49baf63.jpg" width="200"  height="60"></a></p>
 <hr></hr>
 ###★天津大爆炸事件聚焦 ★ 免翻墙快览 ★</hr>
+#####<a href="https://github.com/znianw/1click/wiki/%E3%80%90%E6%96%B0%E3%80%91%E5%A4%A9%E6%B4%A5%E8%98%91%E8%8F%87%E4%BA%91%E4%B8%8B%E7%9A%84%E6%83%8A%E5%A4%A9%E9%BB%91%E5%B9%95">✓【新】天津蘑菇云下的惊天黑幕
+</a>
+
+#####<a href="https://github.com/znianw/1click/wiki/%E3%80%90%E6%96%B0%E3%80%91%E5%A4%A9%E6%B4%A58%C2%B712%E7%88%86%E7%82%B8%E6%B6%89%E4%BA%8B%E4%BC%81%E4%B8%9A%E7%89%B5%E5%87%BA%E5%8E%9F%E5%85%AC%E5%AE%89%E5%B1%80%E9%95%BF">✓【新】天津8·12爆炸涉事企业牵出原公安局长
+
+</a>
 #####<a href="https://github.com/znianw/1click/wiki/%E3%80%90%E7%8B%AC%E5%AE%B6%E3%80%91%E5%A4%A9%E6%B4%A5%E7%88%86%E7%82%B8%E4%B9%A0%E4%B8%A4%E6%99%9A%E6%B2%A1%E7%9D%A1-%E5%AF%B9%E6%B1%9F%E7%88%B6%E5%AD%90%E9%87%87%E5%8F%96%E8%A1%8C%E5%8A%A8">✓【独家】天津爆炸习震怒跳起 对江父子采取行动</a>
 接近中南海的知情人士告诉大纪元，8月12日天津大爆炸后，习近平两晚没睡着，已经暂时控制江泽民父子。这次大爆炸是江逼习近平下手。此前大纪元报导，江泽民、曾庆红曾策划暗杀习近平，所以习一定会抓捕江、曾。
 #####<a href="https://github.com/znianw/1click/wiki/%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%B0%B1%E5%A4%A9%E6%B4%A5%E7%88%86%E7%82%B8%E8%A1%A8%E6%80%81-%E6%88%96%E6%9A%97%E7%82%B9%E6%B1%9F%E6%9B%BE%E5%8F%A6%E7%B1%BB%E6%94%BF%E5%8F%98">✓习近平就天津爆炸表态 或暗点江曾另类政变</a>
