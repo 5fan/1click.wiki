@@ -6,7 +6,7 @@
 <a href="https://git.io/fgp" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/8962833/542b236c-35f7-11e5-9b6b-5ecef4e6a46e.jpg" width="200"  height="60"></a></p>
 <a href="https://pipes.yahoo.com/pipes/pipe.run?_id=40fbfb511221f769a51746fa91a1ff4f" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/8989046/46aa60b8-36c4-11e5-8080-9a1ed49baf63.jpg" width="200"  height="60"></a></p>
 <hr></hr>
-###★天津大爆炸事件聚焦 ★ 免翻墙快览 ★</hr>
+###★ 天津大爆炸事件聚焦 ★ 免翻墙快览 ★</hr>
 
 #####<a href="https://github.com/znianw/1click/wiki/%E3%80%90%E6%96%B0%E3%80%91%E5%A4%A9%E6%B4%A5%E8%98%91%E8%8F%87%E4%BA%91%E4%B8%8B%E7%9A%84%E6%83%8A%E5%A4%A9%E9%BB%91%E5%B9%95">✓【新】天津蘑菇云下的惊天黑幕
 </a>
