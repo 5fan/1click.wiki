@@ -7,7 +7,8 @@
 <a href="https://pipes.yahoo.com/pipes/pipe.run?_id=40fbfb511221f769a51746fa91a1ff4f" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/8989046/46aa60b8-36c4-11e5-8080-9a1ed49baf63.jpg" width="200"  height="60"></a></p>
 <hr></hr>
 ###★ 天津大爆炸事件聚焦 ★ 免翻墙快览 ★</hr>
-
+#####<a href="https://github.com/znianw/1click/wiki/%E3%80%90%E6%96%B0%E3%80%91%E4%B8%8A%E6%B5%B7%E5%8E%9F%E5%89%AF%E7%A7%98%E4%B9%A6%E9%95%BF%E8%A2%AB%E7%AB%8B%E6%A1%88%E4%BE%A6%E6%9F%A5">✓【新】上海原副秘书长被立案侦查
+</a>
 #####<a href="https://github.com/znianw/1click/wiki/%E3%80%90%E6%96%B0%E3%80%91%E5%A4%A9%E6%B4%A5%E8%98%91%E8%8F%87%E4%BA%91%E4%B8%8B%E7%9A%84%E6%83%8A%E5%A4%A9%E9%BB%91%E5%B9%95">✓【新】天津蘑菇云下的惊天黑幕
 </a>
 610年后，天津卫惊天动地，火光冲天，腾空而起的蘑菇云，也彻底炸开了中共政坛重重黑幕，习近平阵营与江泽民阵营的内部厮杀已经真正到了你死我活，白热化的程度。
