@@ -4,7 +4,7 @@
 <a href="http://git.io/HNvvvQ"><img src="https://cloud.githubusercontent.com/assets/13546896/8962834/542bc3b2-35f7-11e5-8cd8-d275cecec187.jpg" width="200"  height="60"></a>
 <a href="http://git.io/2S1IBQ" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/8963614/a7cea12a-35fb-11e5-8285-2c052e5ea386.jpg" width="200"  height="60"  hspace= 15></a>
 <a href="https://git.io/fgp" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/8962833/542b236c-35f7-11e5-9b6b-5ecef4e6a46e.jpg" width="200"  height="60"></a></p>
-<a href="https://github.com/bannedbook/fanqiang/wiki"><img src="https://cloud.githubusercontent.com/assets/13546896/8989046/46aa60b8-36c4-11e5-8080-9a1ed49baf63.jpg" width="200"  height="60"></a></p>
+<a href="https://github.com/bannedbook/fanqiang/wiki/jwproxy"><img src="https://cloud.githubusercontent.com/assets/13546896/8989046/46aa60b8-36c4-11e5-8080-9a1ed49baf63.jpg" width="200"  height="60"></a></p>
 <hr></hr>
 ###★ 天津大爆炸事件聚焦 ★ 免翻墙快览 ★</hr>
 #####<a href="https://github.com/znianw/1click/wiki/%E3%80%90%E6%96%B0%E3%80%91%E4%B8%8A%E6%B5%B7%E5%8E%9F%E5%89%AF%E7%A7%98%E4%B9%A6%E9%95%BF%E8%A2%AB%E7%AB%8B%E6%A1%88%E4%BE%A6%E6%9F%A5">✓【新】上海原副秘书长被立案侦查
