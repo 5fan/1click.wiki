@@ -6,7 +6,7 @@
 <a href="https://git.io/fgp" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/8962833/542b236c-35f7-11e5-9b6b-5ecef4e6a46e.jpg" width="200"  height="60" ></a></p>
 <a href="https://www.connect2truth.org/list/index.html" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/9919207/5407ef14-5c99-11e5-8150-f105b9c2986d.jpg" width="640"  height="60"></a></p>
 <hr></hr>
-#####[大好河山拱手送人 史上最大卖国政权 系列之一：大面积出卖领土给苏俄](https://github.com/znianw/1click/issues/8)
+#####[【大好河山拱手送人·史上最大卖国政权·系列之一】大面积出卖领土给苏俄](https://github.com/znianw/1click/issues/8)
 #####[广西爆炸敏感蹊跷 疑点重重](https://github.com/znianw/1click/issues/7)
 #####[太巧合？柳州爆炸时间点三大诡异](https://github.com/znianw/1click/issues/6)
 #####[【独家】揭秘中共庞大系统专窃西方机密](https://github.com/znianw/1click/issues/2)
