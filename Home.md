@@ -6,6 +6,7 @@
 <a href="https://git.io/fgp" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/8962833/542b236c-35f7-11e5-9b6b-5ecef4e6a46e.jpg" width="200"  height="60" ></a></p>
 <a href="https://www.connect2truth.org/list/index.html" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/9919207/5407ef14-5c99-11e5-8150-f105b9c2986d.jpg" width="640"  height="60"></a></p>
 <hr></hr>
+#####[TPP是围堵中国？还是帮助中国？](https://github.com/znianw/1click/issues/9)
 #####[【中共卖国·系列之一】大面积出卖领土给苏俄](https://github.com/znianw/1click/issues/8)
 #####[【独家】揭秘中共庞大系统专窃西方机密](https://github.com/znianw/1click/issues/2)
 #####[【完整版】谷俊山大案背后的较量](https://github.com/znianw/1click/issues/3)
