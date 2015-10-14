@@ -6,6 +6,7 @@
 <a href="https://git.io/fgp" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/8962833/542b236c-35f7-11e5-9b6b-5ecef4e6a46e.jpg" width="200"  height="60" ></a></p>
 <a href="https://www.connect2truth.org/list/index.html" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/9919207/5407ef14-5c99-11e5-8150-f105b9c2986d.jpg" width="640"  height="60"></a></p>
 <hr></hr>
+#####[【特稿】试图挽救民族危机 习近平与其他中共领导不同](https://github.com/znianw/1click/issues/12)
 #####[【特稿】抛弃中共 习近平可望青史留名](https://github.com/znianw/1click/issues/11)
 #####[TPP是围堵中国？还是帮助中国？](https://github.com/znianw/1click/issues/9)
 #####[五中全会时间至今未公布的原因](https://github.com/znianw/1click/issues/10)
