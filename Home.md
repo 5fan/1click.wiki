@@ -9,7 +9,7 @@
 #####[【特稿】试图挽救民族危机 习近平与其他中共领导不同](https://github.com/znianw/1click/issues/12)
 #####[【特稿】抛弃中共 习近平可望青史留名](https://github.com/znianw/1click/issues/11)
 #####[【完整版】“擒贼先擒王 抓捕江泽民”系列报导](https://github.com/znianw/1click/issues/13)
-#####[【中共卖国·系列之一】大面积出卖领土给苏俄](https://github.com/znianw/1click/issues/8)
+#####[【中共卖国】大面积出卖领土给苏俄、日本、印度、越南](https://github.com/znianw/1click/issues/8)
 #####[【独家】揭秘中共庞大系统专窃西方机密](https://github.com/znianw/1click/issues/2)
 #####[【完整版】谷俊山大案背后的较量](https://github.com/znianw/1click/issues/3)
 #####[【完整版】惨烈国家级剧斗 习江股市决战](https://github.com/znianw/1click/issues/4)
