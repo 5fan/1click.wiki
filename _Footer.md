@@ -1,1 +1,1 @@
-★ 本站永久网址 https://git.io/1fan ★ 敬请收藏 ★ 
+★ 本站永久网址 http://Git.io/1fan ★ 敬请收藏 ★ 
