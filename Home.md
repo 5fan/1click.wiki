@@ -7,7 +7,7 @@
 <a href="https://www.connect2truth.org/list/index.html" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/9919207/5407ef14-5c99-11e5-8150-f105b9c2986d.jpg" width="640"  height="60"></a></p>
 <hr></hr>
 #####[【系列特稿】中共亡党危机](https://github.com/znianw/1click/issues/14)
-#####[【系列特稿】中共卖国·大好河山拱手送人·史上最大卖国政权](https://github.com/znianw/video/issues/1)
+#####[【系列特稿】中共卖国·大好河山拱手送人·史上最大卖国政权](https://github.com/znianw/1click/issues/15)
 #####[【完整版】“擒贼先擒王 抓捕江泽民”系列报导](https://github.com/znianw/1click/issues/13)
 <hr></hr>
 #####[【独家】揭秘中共庞大系统专窃西方机密](https://github.com/znianw/1click/issues/2)
